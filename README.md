@@ -23,8 +23,7 @@ AWS Lambda behind API Gateway.
 2. Install and deploy:
 
    ```
-   uv venv --python 3.13
-   uv pip install -r requirements.txt
+   uv sync
    . .venv/bin/activate
    zappa deploy dev
    ```
@@ -45,10 +44,5 @@ Later changes: `zappa update dev`. Remove everything: `zappa undeploy dev`.
 
 ## Dependencies
 
-`requirements.txt` pins every package. Dependabot opens a PR when one has a security fix. To rebuild it by hand
-(only releases at least 14 days old, as a guard against freshly published malicious versions):
-
-```
-printf 'django\nzappa\n' | uv pip compile - --python-version 3.13 --no-annotate --no-header \
-  --exclude-newer "$(date -u -d '14 days ago' +%F)T00:00:00Z" > requirements.txt
-```
+`uv.lock` pins every package. Dependabot opens a PR for new versions once they are 14 days old, and for security
+fixes at once; they merge themselves once the `check` status passes. Test: `uv run python -m unittest`.
