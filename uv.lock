@@ -419,7 +419,7 @@ wheels = [
 
 [[package]]
 name = "zappa"
-version = "0.63.0"
+version = "0.63.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
@@ -440,9 +440,9 @@ dependencies = [
     { name = "werkzeug" },
     { name = "wheel" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/e2/68386cdb8f99dbddfa56f2d087f417966c6612b448b215b1a05f2b1b0599/zappa-0.63.0.tar.gz", hash = "sha256:1ab6e245ae22bb5998b6083b5c15ccab023615b012c3c7f4c6a08a62cef37c5d", size = 278428, upload-time = "2026-10-08T22:50:36.506Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/a6/ae72e0dcf3e9666d083a4c08ff47bdf48a023a507f25740698f8a0263e69/zappa-0.63.1.tar.gz", hash = "sha256:e400ebff700fd2ffaf1c536d6461e9b6945dea79f1a0eac3ba71bfc262581b4e", size = 285185, upload-time = "2026-11-29T02:20:27.049Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7c/d6/dc748d4b304fac9a70df9dc501f62590dd16ccb4375bbcefa76e15d23f59/zappa-0.63.0-py3-none-any.whl", hash = "sha256:22c7227625d30240895bad631ec04e9935e379462f26333441e3cdd6866cc108", size = 153262, upload-time = "2026-10-08T22:50:34.658Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/03/85ca66ab00df7a2b702098df27e113141ae9c2e7a85d62db84739e06f402/zappa-0.63.1-py3-none-any.whl", hash = "sha256:e4a59a345e5b4fbb6dd51130f26a0d5e246baba20ba036c54ed6bddcce5a4927", size = 155486, upload-time = "2026-11-29T02:20:25.264Z" },
 ]
 
 [[package]]
